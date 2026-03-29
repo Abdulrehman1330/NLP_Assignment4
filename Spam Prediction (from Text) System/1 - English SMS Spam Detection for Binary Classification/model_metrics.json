@@ -1,0 +1,36 @@
+{
+  "dataset_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00228/smsspamcollection.zip",
+  "accuracy": 0.9,
+  "precision": 0.9105,
+  "recall": 0.9,
+  "f1_score": 0.8778,
+  "training_samples": 80,
+  "testing_samples": 20,
+  "classification_report": {
+    "Ham": {
+      "precision": 0.8947368421052632,
+      "recall": 1.0,
+      "f1-score": 0.9444444444444444,
+      "support": 17.0
+    },
+    "Spam": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "accuracy": 0.9,
+    "macro avg": {
+      "precision": 0.9473684210526316,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.7222222222222222,
+      "support": 20.0
+    },
+    "weighted avg": {
+      "precision": 0.9105263157894736,
+      "recall": 0.9,
+      "f1-score": 0.8777777777777777,
+      "support": 20.0
+    }
+  }
+}

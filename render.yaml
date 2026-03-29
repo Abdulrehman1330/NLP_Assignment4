@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: sms-spam-detection
+    env: python
+    plan: free
+    rootDir: "Spam Prediction (from Text) System/1 - English SMS Spam Detection for Binary Classification"
+    buildCommand: "pip install -r requirements.txt && python -c \"import nltk; nltk.download('stopwords')\""
+    startCommand: "gunicorn app:app"

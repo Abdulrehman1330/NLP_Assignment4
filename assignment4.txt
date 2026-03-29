@@ -1,0 +1,87 @@
+   Assignment 4
+   Course: Natural Language Processing                            Semester: Spring 2026
+   Marks: 20                                              Deadline: 25-Mar-2026 (23:59)
+
+
+
+
+                 Developing and Deploying an
+                         NLP System
+
+
+Objectives
+The primary objective of this assignment is to equip students with the practical skills required
+to develop Machine Learning (ML) and Natural Language Processing (NLP) solutions using un-
+structured text datasets. By the end of this assignment, students will be able to:
+
+   • Implement a complete NLP pipeline, from data preparation to model training.
+
+   • Deploy a trained NLP/ML model to a cloud computing environment (e.g., PythonAnywhere).
+
+   • Manage and interact with live, web-based AI applications.
+
+
+Resource Materials Provided
+To assist in your development, the following files have been provided on the course portal:
+  1. Jupyter Notebook: A reference implementation using the Sentiment Prediction dataset.
+
+  2. Reference Dataset: The core CSV file for the Sentiment Prediction problem.
+
+
+Specific Tasks
+Task 1: Code Review and Execution
+Review the provided Jupyter Notebook. Execute the Python code sequentially to thoroughly
+understand the workflow of data preprocessing, feature utilization, model training, and evalu-
+ation.
+
+Task 2: Project Selection and Data Collection
+Select an independent NLP problem (e.g., Gender Prediction from Text, Age Group Prediction
+from Text). Source a relevant dataset from a reputable digital repository such as Kaggle or the
+UCI Machine Learning Repository. Ensure the dataset consists of appropriately structured data
+(features must be pre-extracted or easily identifiable).
+
+ Important Note: The primary input variable for your selected NLP problem must be Text.
+
+
+                                               1
+Task 3: Dataset Sampling
+To ensure efficient processing during initial development, create a “toy dataset” by randomly
+selecting 100 representative instances from your chosen dataset. This sample should mirror
+the structure of the provided Sentiment Prediction example.
+
+Task 4: Model Adaptation
+Adapt the provided reference Python code to suit your newly selected problem. Modify the
+data loading, text preprocessing, and model training steps as necessary to achieve accurate
+predictions for your specific dataset.
+
+Task 5: Cloud Deployment
+Deploy your finalized ML model to a cloud platform. You are strongly encouraged to use Pytho-
+nAnywhere, but you may select any alternative cloud provider (such as Heroku, AWS, or Google
+Cloud) to make your model live and accessible.
+
+Task 6: Testing and Validation
+Verify the functionality of your live web application. Ensure that it correctly accepts user text
+inputs and provides accurate predictions. Save the active URL of your deployed application for
+your final submission.
+
+
+Submission Guidelines
+Please compress all required files into a single .zip archive and upload it as your final solution:
+
+   • Jupyter Notebook (.ipynb): Containing your modified, documented, and fully executed
+     code.
+
+   • Dataset File: The CSV or structured data file used for your specific project.
+
+   • Deployment Link: A text file (.txt) or README containing the active, public URL of your
+     deployed model.
+
+
+Note: Late submissions will be subject to the standard marks deduction policy. Please ensure all web
+links are public and fully accessible to the instructors before submitting.
+
+
+
+
+                                                 2
+

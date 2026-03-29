@@ -1,0 +1,5 @@
+Active URL on 2026-03-26:
+https://heavy-readers-cheat.loca.lt
+
+Note:
+This URL is currently served through a temporary public tunnel to the local Flask app.

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+localtunnel.log
+localtunnel.err
+SMSSpamCollection
+smsspamcollection.zip
+readme
