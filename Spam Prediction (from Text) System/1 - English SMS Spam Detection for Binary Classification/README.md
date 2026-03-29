@@ -43,7 +43,7 @@ Then open `http://127.0.0.1:5000`.
 
 If you deploy this project on Render, use these settings:
 
-- **Root Directory:** `Spam Prediction (from Text) System/1 - English SMS Spam Detection for Binary Classification`
+- **Root Directory:** `render_app/sms_spam_detection`
 - **Build Command:** `pip install -r requirements.txt && python -c "import nltk; nltk.download('stopwords')"`
 - **Start Command:** `gunicorn app:app`
 
